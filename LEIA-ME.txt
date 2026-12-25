@@ -1,0 +1,23 @@
+A JOURNEY BEYOND THE STARS — protótipo inicial
+
+COMO USAR
+- Extraia o ZIP.
+- Abra index.html em um navegador.
+- O protótipo funciona sem instalação e sem internet.
+
+PERSONALIZAÇÃO DAS FOTOS
+- Coloque os prints em assets/images/.
+- Na próxima etapa, vamos inserir os nomes dos arquivos no HTML/JavaScript e ajustar as legendas.
+- Não envie fotos privadas de conversas de outras pessoas sem considerar a privacidade delas.
+
+O QUE JÁ ESTÁ IMPLEMENTADO
+- Tela inicial e entrada do nome do aventureiro.
+- Diálogos narrativos.
+- Um enigma com dicas.
+- Lembrança dos pandas.
+- Revelação e declaração final.
+- Botões de resposta, com recusa disponível após a brincadeira.
+- Layout responsivo para celular e computador.
+
+OBSERVAÇÃO
+Este é o primeiro protótipo funcional. Os espaços de lembranças ainda são marcadores; a arte final, novas missões, inventário, animações e trilha sonora serão refinados nas próximas versões.

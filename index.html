@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d38">
+  <title>A Journey Beyond the Stars</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <div class="sky" aria-hidden="true">
+      <span class="moon"></span><span class="star s1"></span><span class="star s2"></span>
+      <span class="star s3"></span><span class="star s4"></span><span class="star s5"></span>
+      <div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
+      <div class="forest"></div>
+      <div class="fireflies"></div>
+    </div>
+
+    <header class="topbar">
+      <span class="brand-mark">✦</span>
+      <span>A JOURNEY BEYOND THE STARS</span>
+      <span class="chapter" id="chapter-label">PRÓLOGO</span>
+    </header>
+
+    <section class="screen active" id="welcome-screen">
+      <div class="welcome-content">
+        <p class="eyebrow">UMA PEQUENA AVENTURA</p>
+        <h1>A Journey<br><em>Beyond the Stars</em></h1>
+        <p class="lead">Algumas histórias começam de maneiras curiosas...</p>
+        <button class="primary-btn" id="start-btn">Começar aventura <span>→</span></button>
+        <p class="tiny-note">Uma história, algumas lembranças e um caminho ainda desconhecido.</p>
+      </div>
+    </section>
+
+    <section class="screen" id="name-screen">
+      <div class="story-card name-card">
+        <p class="eyebrow">ANTES DE COMEÇAR</p>
+        <h2>Quem está se aventurando?</h2>
+        <p>Mas estou me adiantando. Antes de começar, preciso saber: qual é o seu nome, aventureiro?</p>
+        <label for="player-name">Nome do aventureiro</label>
+        <input id="player-name" maxlength="24" autocomplete="given-name" placeholder="Digite seu nome...">
+        <button class="primary-btn" id="name-submit">Esse sou eu <span>→</span></button>
+        <p class="form-hint" id="name-hint" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="screen" id="story-screen">
+      <div class="story-card">
+        <p class="eyebrow" id="story-eyebrow">UMA MISSÃO</p>
+        <h2 id="story-title">Uma aventura inesperada</h2>
+        <div class="story-copy" id="story-copy"></div>
+        <div class="memory-slot" id="memory-slot" hidden>
+          <div class="memory-placeholder" id="memory-placeholder">
+            <span>✧</span><small>Uma lembrança será colocada aqui</small>
+          </div>
+          <img id="memory-image" alt="Lembrança da aventura" hidden>
+          <p id="memory-caption"></p>
+        </div>
+        <div class="story-actions">
+          <button class="primary-btn" id="story-next">Continuar <span>→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="puzzle-screen">
+      <div class="story-card puzzle-card">
+        <p class="eyebrow">MISSÃO 01 · UM PEQUENO ENIGMA</p>
+        <h2>O símbolo do acaso</h2>
+        <p>Uma passagem antiga guarda um segredo. Escolha o símbolo que melhor representa algo bom que acontece sem ter sido planejado.</p>
+        <div class="symbol-grid" id="symbol-grid">
+          <button class="symbol" data-choice="moon" aria-label="Lua">☾</button>
+          <button class="symbol" data-choice="leaf" aria-label="Folha">❧</button>
+          <button class="symbol" data-choice="star" aria-label="Estrela">✦</button>
+          <button class="symbol" data-choice="gem" aria-label="Cristal">◇</button>
+        </div>
+        <p class="hint-line" id="puzzle-feedback" aria-live="polite">Escolha com calma. Não existe cronômetro.</p>
+        <button class="text-btn" id="hint-btn">Preciso de uma dica</button>
+        <div class="story-actions">
+          <button class="primary-btn" id="puzzle-next" disabled>Seguir caminho <span>→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="final-screen">
+      <div class="story-card final-card">
+        <p class="eyebrow">MISSÃO FINAL</p>
+        <h2>Um caminho ainda não escrito</h2>
+        <div class="story-copy">
+          <p id="final-greeting"></p>
+          <p>Existe uma pequena informação que talvez você não saiba...</p>
+          <p>Quando ouvi falar de você pela primeira vez, fiquei curiosa. Então pedi uma foto sua.</p>
+          <p>E bom... acho que você já pode imaginar o que aconteceu depois. KKKKK. Sim, você chamou minha atenção antes mesmo de saber que eu existia.</p>
+          <p>Com o tempo, gostei de compartilhar partidas, conversas e pequenos momentos contigo. Queria agradecer por ter aparecido na minha vida. Talvez você nem imagine, mas algumas dessas interações se tornaram lembranças muito queridas para mim.</p>
+          <p><strong>Eu gosto de você.</strong> E gostaria de ter a oportunidade de te conhecer além da amizade: sair juntos, conversar mais, compartilhar outros momentos e descobrir, sem pressa, se existe algo que podemos construir.</p>
+          <p>Não quero antecipar o final dessa história. Só gostaria de saber se você toparia dar os primeiros passos comigo.</p>
+          <p class="final-question">Então, aventureiro... você aceitaria começar essa nova aventura comigo?</p>
+        </div>
+        <div class="choice-area">
+          <button class="yes-btn" id="yes-btn">Aceitar a aventura ♥</button>
+          <button class="no-btn" id="no-btn">Recusar a aventura</button>
+        </div>
+        <p class="choice-feedback" id="choice-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="screen" id="ending-screen">
+      <div class="story-card ending-card">
+        <p class="eyebrow" id="ending-eyebrow">QUEST COMPLETED</p>
+        <h2 id="ending-title">Uma nova possibilidade foi desbloqueada.</h2>
+        <div id="ending-copy" class="story-copy"></div>
+        <button class="primary-btn" id="restart-btn">Rever a aventura <span>↻</span></button>
+      </div>
+    </section>
+
+    <footer class="footer"><span>✧</span> feito com carinho pela desenvolvedora <span>✧</span></footer>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
